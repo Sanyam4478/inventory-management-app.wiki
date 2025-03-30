@@ -32,4 +32,4 @@ GitHub is free for public projects and integrates with CI/CD tools (like GitHub 
 
 ---
 
-This version control setup helped ensure that code changes were safe, trackable, and manageable throughout the capstone development process.
+This version control setup helped ensure that code changes were safe, trackable, and manageable throughout development.
